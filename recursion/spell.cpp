@@ -1,0 +1,16 @@
+#include <iostream>
+#include<string>
+using namespace std;
+string arr[]={"zero","one","two","three","four","five","six","seven","eight","nine"};
+void spell(int n)
+{
+    if(n==0)
+    return;
+    spell(n/10);
+    cout<<arr[n%10]<<" ";
+}
+int main()
+{
+    int n; cin>>n;
+    spell(n);
+}
